@@ -474,7 +474,8 @@ function run(L){
 
   /* 1 */
   var mount=$('audiomount'),audio=null,loop=null;
-  if(L.audio&&L.audio.url){audio=document.createElement('audio');audio.controls=true;audio.preload='none';audio.src=L.audio.url;mount.appendChild(audio);var cap=document.createElement('p');cap.style.cssText='margin:9px 0 0;font-size:12.5px;color:var(--ink3)';cap.textContent=L.audio.range+' · '+L.audio.credit;mount.appendChild(cap);audio.addEventListener('timeupdate',function(){if(loop&&audio.currentTime>=loop[1])audio.currentTime=loop[0];});}
+  if(L.audio&&L.audio.url){audio=document.createElement('audio');audio.controls=true;audio.preload='none';audio.src=L.audio.url;mount.appendChild(audio);var cap=document.createElement('p');cap.style.cssText='margin:9px 0 0;font-size:12.5px;color:var(--ink3)';cap.textContent=L.audio.range+' · '+L.audio.credit;mount.appendChild(cap);audio.addEventListener('timeupdate',function(){if(loop&&audio.currentTime>=loop[1])audio.currentTime=loop[0];});if(L.audio.start){var _st=false;audio.addEventListener('play',function(){if(!_st&&!loop&&audio.currentTime<1){audio.currentTime=L.audio.start;}_st=true;});}}
+  else if(L.audio&&L.audio.links&&L.audio.links.length){mount.innerHTML='<p style="margin:0 0 10px;font-size:13px;color:var(--ink2)">'+esc(L.audio.range||'')+'</p>'+L.audio.links.map(function(k){return '<div style="margin:0 0 12px"><div style="font-size:13px;margin:0 0 4px">'+esc(k.label)+'</div><audio controls preload="none" src="'+esc(k.url)+'" style="width:100%"></audio></div>';}).join('');}
   else mount.innerHTML='<div class="player-empty"><span class="dot"></span>'+esc(L.audio.range)+' — 음원이 연결되면 여기서 재생돼요. 그 전까지 문장 ▶는 브라우저 음성으로 읽어줍니다.</div>';
   $('rates').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');if(audio)audio.playbackRate=parseFloat(b.dataset.r);});
   function playSent(i){var s=L.scene[i];if(audio&&s.t){if(loop&&loop[0]===s.t[0]){loop=null;audio.pause();return;}loop=s.t;audio.currentTime=s.t[0];audio.play();}else say(s.en,0.9);}
@@ -503,7 +504,7 @@ function run(L){
   });
   $('hideen').onclick=function(){var on=this.getAttribute('aria-pressed')!=='true';this.setAttribute('aria-pressed',String(on));sceneEl.classList.toggle('hide-en',on);document.querySelectorAll('.sent-en').forEach(function(x){x.classList.remove('peek');});};
   $('rhythmtool').onclick=function(){var on=this.getAttribute('aria-pressed')!=='true';this.setAttribute('aria-pressed',String(on));sceneEl.classList.toggle('show-rhythm',on);};
-  $('ctx').innerHTML='<h3>배경</h3><p>'+esc(L.context||'')+'</p>'+(L.source_url?'<a href="'+esc(L.source_url)+'" target="_blank" rel="noopener">전체 원문 보기 (Project Gutenberg)</a>':'');
+  $('ctx').innerHTML='<h3>배경</h3><p>'+esc(L.context||'')+'</p>'+(L.source_url?'<a href="'+esc(L.source_url)+'" target="_blank" rel="noopener">'+esc(L.source_label||'원문 전체 보기')+'</a>':'');
 
   /* 3 */
   function renderPron(){$('pron').innerHTML=(L.pron||[]).map(function(p,i){var st=esc(p.stress).replace(/\[([^\]]+)\]/g,'<em>$1</em>');var prev=D.wp&&D.wp[p.w];return '<li><div class="h"><span class="wd serif">'+st+'</span>'+sayBtn(p.w)+sayBtn(p.w,true)+'<button class="say mic" data-wc="'+i+'" aria-label="내 발음 판독">🎤</button><span class="wres" id="wr'+i+'">'+(prev?'<span class="hit">✓</span>':'')+'</span><span class="ipa"><small>'+(S.accent==='uk'?'영':'미')+'</small>/'+esc(S.accent==='uk'?p.uk:p.us)+'/</span></div><dl><dt>함정</dt><dd class="trap">'+esc(p.trap)+'</dd><dt>입</dt><dd>'+esc(p.tip)+'</dd></dl></li>';}).join('');}
