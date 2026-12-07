@@ -1,0 +1,69 @@
+{
+  "day": 2, "total": 180,
+  "work": "Pride and Prejudice", "author": "Jane Austen", "chapter": "Chapter 1",
+  "source_url": "https://www.gutenberg.org/ebooks/1342",
+  "scene_ko": "베넷 부인이 롱 부인에게 들은 새 이웃 소식을 숨도 안 쉬고 쏟아내는 장면. 부자, 미혼 — 그녀에게 필요한 정보는 딱 두 개예요.",
+  "context": "연 4~5천 파운드는 지금 가치로 수십억 원대 연 소득이에요. 사두마차(chaise and four)는 그 재력을 한눈에 보여주는 장치고요. 미카엘마스(9월 29일)는 영국에서 임대 계약이 시작되는 분기일이라, '미카엘마스 전에 입주'는 '이번 분기 안에 들어온다'는 구체적 일정이에요.",
+  "audio": { "url": "https://archive.org/download/pride_prejudice_krs_librivox/pride_and_prejudice_01_austen_64kb.mp3", "range": "Chapter 1 · 약 0:45 ~ 1:30", "credit": "LibriVox · Karen Savage 낭독 · 퍼블릭 도메인" },
+  "feedback_webhook": null,
+  "scene": [
+    { "en": "This was invitation enough.",
+      "ko": "그거면 말을 꺼내기에 충분했다.",
+      "rhythm": "This was invi*ta*tion e*nough*.",
+      "words": [ { "w": "invitation", "g": "초대, 권유", "n": "여기선 '말해도 된다는 신호'라는 뜻", "f": "core" } ],
+      "grammar": "명사 뒤에 enough를 붙이는 형태(invitation enough, time enough)는 문어체예요. 지금은 enough time처럼 명사 앞에 둡니다.",
+      "real": "That was all the encouragement she needed. — 같은 상황을 현대 영어로 하면 이렇게." },
+    { "en": "\"Why, my dear, you must know, Mrs. Long says that Netherfield is taken by a young man of large fortune from the north of England; that he came down on Monday in a chaise and four to see the place, and was so much delighted with it, that he agreed with Mr. Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.\"",
+      "ko": "\"글쎄, 여보, 들어봐요. 롱 부인 말이 네더필드를 북부 출신 큰 부자 청년이 얻었대요. 월요일에 사두마차를 타고 집을 보러 왔다가 너무 마음에 들어서 그 자리에서 모리스 씨랑 계약했고, 미카엘마스 전에 입주하고, 하인 몇은 다음 주 말까지 들어온대요.\"",
+      "rhythm": "*Why*, my *dear*, you must *know*, Mrs. *Long* says‿that *Ne*therfield is *ta*ken by‿a *young man*‿of *large for*tune from‿the *north*‿of *Eng*land; that‿he came *down*‿on *Mon*day in‿a *chaise*‿and *four* to *see*‿the *place*, and was *so* much de*light*ed‿with‿it, that‿he a*greed* with Mr. *Mor*ris im*me*diately; that‿he‿is to take po*ssess*ion be*fore Mich*aelmas, and *some*‿of‿his *ser*vants are‿to‿be in‿the *house* by‿the *end*‿of *next week*.",
+      "words": [
+        { "w": "you must know", "g": "있잖아요, 들어봐요", "n": "지금은 You know what? / Guess what?", "f": "old" },
+        { "w": "chaise and four", "g": "말 네 필이 끄는 마차", "n": "재력 과시. 요즘으로 치면 고급 세단 타고 등장", "f": "old" },
+        { "w": "take possession", "g": "넘겨받다, 입주하다", "n": "부동산·계약서에서 지금도 쓰는 표현", "f": "mid" },
+        { "w": "by the end of next week", "g": "다음 주 말까지", "n": "마감 표현 그대로 업무에서 씁니다", "f": "core" } ],
+      "grammar": "says that ~; that ~; that ~ — that절을 세미콜론으로 이어 소문을 줄줄이 늘어놓는 구조예요. 베넷 부인의 수다 리듬이 문법에 그대로 들어 있어요. is to take, are to be 의 be to + 동사원형은 '~할 예정이다'.",
+      "real": "The new hire is to start before Q1. — be to 예정 표현은 공지문·메일에서 지금도 씁니다." },
+    { "en": "\"What is his name?\" \"Bingley.\"",
+      "ko": "\"이름이 뭐요?\" \"빙리요.\"",
+      "rhythm": "*What*‿is‿his *name*? *Bing*ley.",
+      "words": [],
+      "grammar": "짧은 질문, 한 단어 대답. 부인의 긴 수다 뒤에 베넷 씨의 무심한 단답이 대비를 만들어요.",
+      "real": "What's the new manager's name? — 새 담당자 물을 때 그대로." },
+    { "en": "\"Is he married or single?\"",
+      "ko": "\"결혼했소, 미혼이오?\"",
+      "rhythm": "Is‿he *mar*ried‿or *sin*gle?",
+      "words": [ { "w": "single", "g": "미혼의", "n": "지금도 공식 서류 표현 (marital status: single)", "f": "core" } ],
+      "grammar": "A or B 선택 의문문. 억양은 A에서 올리고 B에서 내려요 — married↗ or single↘.",
+      "real": "Is it remote or in-person? — 같은 억양 패턴으로." },
+    { "en": "\"Oh! Single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!\"",
+      "ko": "\"어머! 미혼이죠, 당연히! 연 4~5천 파운드짜리 큰 부자 총각이라고요. 우리 딸들한테 얼마나 잘된 일이에요!\"",
+      "rhythm": "*Oh*! *Sin*gle, my *dear*, to‿be *sure*! A *sin*gle *man*‿of *large for*tune; *four*‿or *five thou*sand‿a *year*. What‿a *fine thing* for‿our *girls*!",
+      "words": [
+        { "w": "to be sure", "g": "물론이지, 확실히", "n": "고풍. 지금은 of course, for sure", "f": "old" },
+        { "w": "a year", "g": "1년에, 연간", "n": "연봉 표현 그대로: 100K a year", "f": "core" },
+        { "w": "What a fine thing", "g": "이 얼마나 좋은 일인가", "n": "지금은 What a great opportunity", "f": "mid" } ],
+      "grammar": "What a + 형용사 + 명사! — 주어·동사를 생략한 감탄문이에요.",
+      "real": "What a great opportunity for the team! — 회의에서 좋은 소식에 리액션할 때." }
+  ],
+  "pron": [
+    { "w": "immediately", "stress": "im·[me]·di·ate·ly", "us": "ɪˈmiːdiətli", "uk": "ɪˈmiːdiətli", "trap": "-ate-를 '에이트'로 읽지 않아요. /ət/ 거의 '엇'. '이미디에이틀리'가 아니라 '이-미-디-엇-리'.", "tip": "강세는 두 번째 '미' 하나. 나머지는 빠르게 흘려요." },
+    { "w": "Michaelmas", "stress": "[Mich]·ael·mas", "us": "ˈmɪkəlməs", "uk": "ˈmɪkəlməs", "trap": "Michael(마이클)인데 여기선 '미컬머스'. ch는 /k/, i는 짧은 /ɪ/.", "tip": "9월 29일 성 미카엘 축일. 영국 임대·학기 기준일이라 소설에 자주 나와요." },
+    { "w": "thousand", "stress": "[thou]·sand", "us": "ˈθaʊzənd", "uk": "ˈθaʊzənd", "trap": "th는 무성음 /θ/. '싸우전드'의 ㅆ이 아니라 혀끝을 이 사이로 내밀고 바람만. s는 /z/.", "tip": "three, think, thanks와 같은 혀 위치." },
+    { "w": "chaise", "stress": "[chaise]", "us": "ʃeɪz", "uk": "ʃeɪz", "trap": "'체이스'가 아니라 '셰이즈'. 프랑스어에서 온 말이라 ch=/ʃ/, s=/z/.", "tip": "chef, champagne도 같은 /ʃ/." }
+  ],
+  "chunks": [
+    { "c": "so ~ that ~", "m": "너무 ~해서 …했다. 이유와 결과를 한 문장에", "formal": "The proposal was so compelling that we approved it immediately.", "mid": "He was so impressed with the place that he signed right away.", "casual": "Loved it so much I signed on the spot." },
+    { "c": "by the end of next week", "m": "마감 잡을 때 기본형", "formal": "We will have the report to you by the end of next week.", "mid": "I'll get it done by the end of next week.", "casual": "End of next week, tops." },
+    { "c": "What a great ~ for ~!", "m": "좋은 소식에 반기는 리액션", "formal": "This is a tremendous opportunity for our team.", "mid": "What a great opportunity for the team!", "casual": "That's huge for us!" }
+  ],
+  "quiz": [
+    { "ko": "그 사무실이 너무 마음에 들어서 바로 계약했어요.", "en": "I liked the office so much that I signed right away.", "hint": "so ~ that" },
+    { "ko": "다음 주 말까지 초안 보내드릴게요.", "en": "I'll send you the draft by the end of next week.", "hint": "by the end of next week" },
+    { "ko": "우리 팀한테 정말 좋은 기회네요!", "en": "What a great opportunity for our team!", "hint": "What a ~!" },
+    { "ko": "새 매니저 이름이 뭐예요?", "en": "What's the new manager's name?", "hint": "What's ~'s name?" },
+    { "ko": "정규직이에요, 계약직이에요?", "en": "Is it full-time or contract?", "hint": "A or B? 억양" }
+  ],
+  "task": { "prompt": "최근 마음에 들었던 장소나 물건 하나를 so ~ that ~ 으로 소개하고, 언제까지 뭘 할지 by the end of ~ 로 마무리하세요. 30초.", "seed": "I was so impressed with ... that ...", "examples": "새로 간 카페 · 써본 앱 · 둘러본 집" },
+  "roleplay": "동료가 새로 입주할 사무실 건물에 대해 묻는 상황. 나는 직접 가봤고 마음에 들었다. 상대는 위치·입주 시기·비용을 차례로 묻는다.",
+  "tomorrow": "베넷 씨가 '그게 딸들이랑 무슨 상관이오?'라며 시치미 떼는 장면. It is very likely that ~ 이 나옵니다."
+}

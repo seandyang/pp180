@@ -1,0 +1,72 @@
+{
+  "day": 6, "total": 180,
+  "work": "Pride and Prejudice", "author": "Jane Austen", "chapter": "Chapter 1",
+  "source_url": "https://www.gutenberg.org/ebooks/1342",
+  "scene_ko": "부인이 '내 신경'을 꺼내자 베넷 씨가 정중한 척 최고 수위로 비꼬는 장면. 오스틴식 아이러니의 교과서예요.",
+  "context": "'nerves'는 19세기 상류층 여성의 단골 호소였어요. 지금으로 치면 '나 스트레스 받아'에 가깝죠. 베넷 씨는 그걸 '오랜 친구'라고 부르며 20년째 같은 레퍼토리를 비꼬는 거예요.",
+  "audio": { "url": "https://archive.org/download/pride_prejudice_krs_librivox/pride_and_prejudice_01_austen_64kb.mp3", "range": "Chapter 1 · 약 3:25 ~ 4:00", "credit": "LibriVox · Karen Savage 낭독 · 퍼블릭 도메인" },
+  "feedback_webhook": null,
+  "scene": [
+    { "en": "\"Mr. Bennet, how can you abuse your own children in such a way? You take delight in vexing me. You have no compassion for my poor nerves.\"",
+      "ko": "\"여보, 어떻게 자기 자식을 그렇게 깎아내려요? 당신은 날 약 올리는 걸 즐기죠. 내 불쌍한 신경은 조금도 안 헤아려 주고.\"",
+      "rhythm": "Mr. *Ben*net, how *can*‿you a*buse* your *own chil*dren in *such*‿a *way*? You take de*light* in *vex*ing‿me. You have *no* com*pas*sion for‿my *poor nerves*.",
+      "words": [
+        { "w": "abuse", "g": "헐뜯다, 깎아내리다", "n": "여기선 말로 깎아내리기. 지금 abuse는 훨씬 무거운 말이라 조심", "f": "mid" },
+        { "w": "take delight in", "g": "~을 즐기다", "n": "격식. 지금은 enjoy -ing", "f": "old" },
+        { "w": "vexing", "g": "짜증나게 하는", "n": "a vexing problem = 골치 아픈 문제로 지금도 씀", "f": "mid" },
+        { "w": "nerves", "g": "신경, 예민함", "n": "get on my nerves = 신경 거슬리게 하다", "f": "core" } ],
+      "grammar": "in such a way = '그런 식으로'. take delight in + -ing.",
+      "real": "It really gets on my nerves. — 친한 사이에서만 쓰세요." },
+    { "en": "\"You mistake me, my dear. I have a high respect for your nerves. They are my old friends.\"",
+      "ko": "\"오해요, 여보. 난 당신 신경을 아주 존중하오. 내 오랜 친구들인걸.\"",
+      "rhythm": "You mis*take*‿me, my *dear*. I have‿a *high* re*spect* for‿your *nerves*. They're my *old friends*.",
+      "words": [
+        { "w": "You mistake me", "g": "오해하는 거요", "n": "지금은 You've got me wrong / Don't get me wrong", "f": "mid" },
+        { "w": "high respect", "g": "깊은 존중", "n": "have a high regard for ~ 로도 써요", "f": "mid" } ],
+      "grammar": "mistake + 사람 = '그 사람 뜻을 잘못 알다'. 지금은 misunderstand me가 자연스러워요.",
+      "real": "Don't get me wrong, I love the idea." },
+    { "en": "\"I have heard you mention them with consideration these last twenty years at least.\"",
+      "ko": "\"적어도 지난 20년 동안 당신이 그 신경 얘기를 정중하게 하는 걸 들어왔으니.\"",
+      "rhythm": "I've *heard*‿you *men*tion‿them with considera*tion* these *last twen*ty *years* at *least*.",
+      "words": [
+        { "w": "these last twenty years", "g": "지난 20년 동안", "n": "지금은 for the last twenty years", "f": "mid" },
+        { "w": "at least", "g": "적어도", "n": "매일 쓰는 필수 표현", "f": "core" } ],
+      "grammar": "have heard + 사람 + 동사원형 — 지각동사 뒤 원형. 현재완료라 '지금까지 쭉'의 느낌.",
+      "real": "I've heard him mention it a few times." },
+    { "en": "\"Ah, you do not know what I suffer.\"",
+      "ko": "\"아, 내가 얼마나 괴로운지 당신은 몰라요.\"",
+      "rhythm": "*Ah*, you *don't know* what‿I *suf*fer.",
+      "words": [ { "w": "suffer", "g": "고통받다", "n": "suffer from ~ = ~로 고생하다", "f": "core" } ],
+      "grammar": "know + 간접의문문(what I suffer). 의문문 어순이 아니라 평서문 어순.",
+      "real": "You have no idea what I've been dealing with." },
+    { "en": "\"But I hope you will get over it, and live to see many young men of four thousand a year come into the neighbourhood.\"",
+      "ko": "\"그래도 이겨내서, 연 4천짜리 청년들이 우리 동네로 줄줄이 들어오는 걸 오래오래 보길 바라오.\"",
+      "rhythm": "But‿I *hope* you'll get *o*ver‿it, and *live*‿to *see man*y *young men*‿of *four thou*sand‿a *year* come into‿the *neigh*bourhood.",
+      "words": [
+        { "w": "get over", "g": "극복하다, 털어내다", "n": "지금도 매일 쓰는 구동사", "f": "core" },
+        { "w": "live to see", "g": "살아서 ~을 보다", "n": "I hope I live to see it = 그날이 오면 좋겠다", "f": "mid" } ],
+      "grammar": "see + 목적어 + 동사원형(come). 지각동사 패턴이 한 번 더 나왔어요.",
+      "real": "You'll get over it. / I hope I live to see that day." }
+  ],
+  "pron": [
+    { "w": "abuse", "stress": "a·[buse]", "us": "əˈbjuːz", "uk": "əˈbjuːz", "trap": "동사는 끝이 /z/ '어뷰즈', 명사는 /s/ '어뷰스'. 철자는 같고 소리가 달라요.", "tip": "use(동사 /z/, 명사 /s/)와 같은 규칙." },
+    { "w": "nerves", "stress": "[nerves]", "us": "nɜːrvz", "uk": "nɜːvz", "trap": "'너브스'로 모음을 넣지 않아요. 한 음절, 끝을 /vz/로 울려요.", "tip": "v는 윗니를 아랫입술에, 이어서 z 진동." },
+    { "w": "compassion", "stress": "com·[pas]·sion", "us": "kəmˈpæʃən", "uk": "kəmˈpæʃən", "trap": "'패'는 입을 크게 /æ/. 첫 음절은 '컴'으로 약하게.", "tip": "passion에 com을 붙인 것. 강세 자리도 같아요." },
+    { "w": "consideration", "stress": "con·si·de·[ra]·tion", "us": "kənˌsɪdəˈreɪʃən", "uk": "kənˌsɪdəˈreɪʃən", "trap": "consider는 '시'에, consideration은 '레이'에 강세. 단어가 길어지면 강세가 이동해요.", "tip": "-tion 단어는 바로 앞 음절에 강세: information, presentation." }
+  ],
+  "chunks": [
+    { "c": "Don't get me wrong, ~", "m": "오해를 막고 본론 꺼내기", "formal": "Please don't misunderstand me — I fully support the idea.", "mid": "Don't get me wrong, I love the idea.", "casual": "Not gonna lie, I love it, but…" },
+    { "c": "get over ~", "m": "극복하다, 털어내다", "formal": "It took the team some time to recover from the setback.", "mid": "We'll get over it.", "casual": "Just get over it. (친한 사이에서만, 무심하게 들림)" },
+    { "c": "at least", "m": "적어도. 최소치를 말할 때", "formal": "We will need at least two weeks for testing.", "mid": "We need at least two weeks.", "casual": "Two weeks, minimum." }
+  ],
+  "quiz": [
+    { "ko": "오해하지 마세요, 아이디어는 정말 좋아요.", "en": "Don't get me wrong, I love the idea.", "hint": "Don't get me wrong" },
+    { "ko": "적어도 2주는 필요해요.", "en": "We need at least two weeks.", "hint": "at least" },
+    { "ko": "금방 털어낼 거예요.", "en": "I'll get over it soon.", "hint": "get over" },
+    { "ko": "그가 그 얘기 하는 거 몇 번 들었어요.", "en": "I've heard him mention it a few times.", "hint": "hear + 사람 + 동사원형" },
+    { "ko": "제가 요즘 뭘 감당하고 있는지 모르실 거예요.", "en": "You have no idea what I've been dealing with.", "hint": "have no idea what" }
+  ],
+  "task": { "prompt": "최근 아쉬웠던 일 하나와 그걸 어떻게 털어냈는지 30초. Don't get me wrong 과 get over 를 넣어서.", "seed": "Don't get me wrong, it was ... but I got over it by ...", "examples": "떨어진 지원 · 망친 발표 · 취소된 여행" },
+  "roleplay": "동료가 프로젝트가 엎어져서 속상해한다. 나는 공감하되 Don't get me wrong 으로 솔직한 의견도 낸다. 상대는 처음엔 서운해하다가 받아들인다.",
+  "tomorrow": "1장 마지막. 화자가 두 사람의 성격을 한 문단으로 정리해요. 주간 자가 진단도 열립니다."
+}

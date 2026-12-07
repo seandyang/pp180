@@ -1,0 +1,69 @@
+{
+  "day": 3, "total": 180,
+  "work": "Pride and Prejudice", "author": "Jane Austen", "chapter": "Chapter 1",
+  "source_url": "https://www.gutenberg.org/ebooks/1342",
+  "scene_ko": "베넷 씨가 일부러 시치미를 떼고, 부인은 속이 터지는 장면. 짧은 반문과 긴 하소연이 번갈아 나와요.",
+  "context": "그 시절엔 집안의 가장이 새 이웃을 먼저 방문해 인사해야 딸들이 그 집과 교류할 수 있었어요. 그래서 '당신이 가야 해요'가 부인에겐 사활이 걸린 문제고, 베넷 씨는 그걸 알면서 일부러 모르는 척 놀리는 거예요.",
+  "audio": { "url": "https://archive.org/download/pride_prejudice_krs_librivox/pride_and_prejudice_01_austen_64kb.mp3", "range": "Chapter 1 · 약 1:30 ~ 2:05", "credit": "LibriVox · Karen Savage 낭독 · 퍼블릭 도메인" },
+  "feedback_webhook": null,
+  "scene": [
+    { "en": "\"How so? How can it affect them?\"",
+      "ko": "\"어째서? 그게 애들한테 무슨 영향이 있다고?\"",
+      "rhythm": "How *so*? How *can*‿it af*fect*‿them?",
+      "words": [ { "w": "affect", "g": "영향을 미치다", "n": "affect(동사) / effect(명사) 구분 필수", "f": "core" } ],
+      "grammar": "How so? = '왜 그렇죠?' 하는 짧은 반문. How can it affect ~? 는 의문사 + 조동사 + 주어 + 동사.",
+      "real": "How will this affect our timeline? — 회의 단골 질문." },
+    { "en": "\"My dear Mr. Bennet,\" replied his wife, \"how can you be so tiresome! You must know that I am thinking of his marrying one of them.\"",
+      "ko": "\"여보, 어쩜 그렇게 답답하게 굴어요! 그 사람이 우리 딸 중 하나랑 결혼하는 걸 생각하고 있다는 거 알잖아요.\"",
+      "rhythm": "My *dear* Mr. *Ben*net, re*plied*‿his *wife*, how *can*‿you be *so tire*some! You must *know* that‿I'm *think*ing‿of his *mar*rying *one*‿of‿them.",
+      "words": [
+        { "w": "tiresome", "g": "짜증나게 하는, 지겨운", "n": "지금은 annoying", "f": "old" },
+        { "w": "I am thinking of", "g": "~을 생각 중이다", "n": "thinking of -ing = 고려 중", "f": "core" } ],
+      "grammar": "his marrying — 동명사 앞 소유격이 '누가' 하는지를 나타내요. 구어에선 him marrying이 더 흔해요.",
+      "real": "I'm thinking of moving the meeting to Thursday." },
+    { "en": "\"Is that his design in settling here?\"",
+      "ko": "\"그게 그 사람이 여기 자리 잡는 목적이란 말이오?\"",
+      "rhythm": "Is *that*‿his de*sign* in *set*tling *here*?",
+      "words": [
+        { "w": "design", "g": "의도, 꿍꿍이", "n": "이 뜻은 고풍. 지금은 intention, plan", "f": "old" },
+        { "w": "settling", "g": "정착하다", "n": "settle in = 새 곳에 적응하다", "f": "core" } ],
+      "grammar": "in -ing = '~하는 데 있어서'. 목적을 묻는 격식체예요.",
+      "real": "Are you settling in okay? — 새로 온 동료에게 하는 인사." },
+    { "en": "\"Design! Nonsense, how can you talk so! But it is very likely that he may fall in love with one of them, and therefore you must visit him as soon as he comes.\"",
+      "ko": "\"목적이라니! 말도 안 돼요, 어쩜 그런 말을! 그래도 그 사람이 우리 애 중 하나랑 사랑에 빠질 가능성은 아주 높으니까, 오자마자 당신이 인사하러 가야 해요.\"",
+      "rhythm": "De*sign*! *Non*sense, how *can*‿you *talk* so! But‿it's *ve*ry *like*ly that‿he may *fall*‿in *love* with *one*‿of‿them, and *there*fore you *must vis*it‿him as *soon*‿as‿he *comes*.",
+      "words": [
+        { "w": "very likely", "g": "가능성이 아주 높은", "n": "확률 표현의 기본", "f": "core" },
+        { "w": "therefore", "g": "그러므로", "n": "글·발표에선 살아 있고, 말로는 so", "f": "mid" },
+        { "w": "as soon as", "g": "~하자마자", "n": "뒤에는 현재형 (미래 의미)", "f": "core" } ],
+      "grammar": "as soon as he comes — 미래 일인데 현재형이에요. 시간 접속사(when, as soon as, after) 뒤 규칙.",
+      "real": "I'll call you as soon as I hear back." },
+    { "en": "\"I see no occasion for that.\"",
+      "ko": "\"그럴 필요까진 없을 것 같소.\"",
+      "rhythm": "I see *no* oc*ca*sion for *that*.",
+      "words": [ { "w": "occasion", "g": "필요, 이유", "n": "이 뜻은 고풍. 지금은 I don't see the need for that", "f": "old" } ],
+      "grammar": "I see no + 명사 = I don't see any ~. no를 명사 앞에 두면 더 단호하게 들려요.",
+      "real": "I don't see the need for another meeting." }
+  ],
+  "pron": [
+    { "w": "affect", "stress": "af·[fect]", "us": "əˈfekt", "uk": "əˈfekt", "trap": "첫 a를 '애'로 세게 읽지 않아요. '어-펙트', 강세는 뒤. effect(이-펙트)와 소리가 거의 같아 문맥으로 구분해요.", "tip": "f는 윗니를 아랫입술에 살짝 대고." },
+    { "w": "nonsense", "stress": "[non]·sense", "us": "ˈnɑːnsens", "uk": "ˈnɒnsəns", "trap": "'논센스'의 '논'이 미국식은 '난'. 강세는 앞.", "tip": "두 번째 음절은 힘을 빼요." },
+    { "w": "therefore", "stress": "[there]·fore", "us": "ˈðerfɔːr", "uk": "ˈðeəfɔː", "trap": "th는 유성음 /ð/. '데어포'의 ㄷ이 아니라 혀끝을 이 사이에 두고 울려요.", "tip": "문장 앞에서 살짝 쉬고 말하면 논리가 또렷해져요." },
+    { "w": "occasion", "stress": "oc·[ca]·sion", "us": "əˈkeɪʒən", "uk": "əˈkeɪʒən", "trap": "-sion이 '션'이 아니라 /ʒən/ '젼'. usually, decision과 같은 소리.", "tip": "첫 o는 '어'로 약하게." }
+  ],
+  "chunks": [
+    { "c": "How will this affect ~?", "m": "영향 묻기. 회의 핵심 질문", "formal": "Could you clarify how this change will affect our timeline?", "mid": "How will this affect the timeline?", "casual": "Does this mess up the timeline?" },
+    { "c": "It's very likely that ~", "m": "가능성을 높게 예측할 때", "formal": "It is highly likely that the launch will be delayed.", "mid": "It's very likely that we'll push the launch.", "casual": "We'll probably push it." },
+    { "c": "as soon as ~", "m": "~하자마자. 뒤는 현재형", "formal": "I will contact you as soon as I receive confirmation.", "mid": "I'll let you know as soon as I hear back.", "casual": "I'll ping you the second I hear." }
+  ],
+  "quiz": [
+    { "ko": "이게 우리 일정에 어떤 영향을 줄까요?", "en": "How will this affect our schedule?", "hint": "affect" },
+    { "ko": "출시가 미뤄질 가능성이 아주 높아요.", "en": "It's very likely that the launch will be delayed.", "hint": "very likely" },
+    { "ko": "답 오면 바로 알려드릴게요.", "en": "I'll let you know as soon as I hear back.", "hint": "as soon as + 현재" },
+    { "ko": "회의를 목요일로 옮길까 생각 중이에요.", "en": "I'm thinking of moving the meeting to Thursday.", "hint": "thinking of -ing" },
+    { "ko": "회의를 또 할 필요는 없을 것 같아요.", "en": "I don't see the need for another meeting.", "hint": "I don't see the need" }
+  ],
+  "task": { "prompt": "곧 바뀌는 일정이나 제도 하나를 골라, How will this affect ~? 로 묻고 스스로 답하세요. It's very likely that ~ 을 한 번 넣어서. 30초.", "seed": "How will this affect ...? Well, it's very likely that ...", "examples": "회사 휴가 정책 · 이사 · 새 앱 도입" },
+  "roleplay": "팀장이 다음 달부터 출근 정책이 바뀐다고 알린 직후. 나는 영향과 가능성을 묻고, 상대는 아직 확실하지 않다며 조심스럽게 답한다.",
+  "tomorrow": "부인이 '딸들을 생각해요'라며 남편을 설득하는 장면. I assure you 가 나옵니다."
+}

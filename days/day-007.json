@@ -1,0 +1,75 @@
+{
+  "day": 7, "total": 180,
+  "work": "Pride and Prejudice", "author": "Jane Austen", "chapter": "Chapter 1",
+  "source_url": "https://www.gutenberg.org/ebooks/1342",
+  "scene_ko": "1장 마무리. 대화가 끝나고 화자가 베넷 부부의 성격을 냉정하게 한 문단으로 정리합니다.",
+  "context": "1장 마지막 문단은 화자가 직접 나서서 두 인물을 판정해요. 오스틴은 이런 '요약 판결문'을 짧고 단정하게 씁니다. mean understanding의 mean은 '못된'이 아니라 '보잘것없는'이라는 옛 뜻이에요.",
+  "audio": { "url": "https://archive.org/download/pride_prejudice_krs_librivox/pride_and_prejudice_01_austen_64kb.mp3", "range": "Chapter 1 · 약 4:00 ~ 끝", "credit": "LibriVox · Karen Savage 낭독 · 퍼블릭 도메인" },
+  "feedback_webhook": null,
+  "scene": [
+    { "en": "\"It will be no use to us, if twenty such should come, since you will not visit them.\"",
+      "ko": "\"그런 사람이 스무 명 와도 우리한텐 소용없어요. 당신이 방문을 안 할 테니까.\"",
+      "rhythm": "It'll be *no use* to‿us, if *twen*ty such should *come*, since you *won't vis*it‿them.",
+      "words": [
+        { "w": "no use", "g": "소용없는", "n": "It's no use -ing = ~해봐야 소용없다", "f": "core" },
+        { "w": "should come", "g": "(혹시라도) 온다면", "n": "if ~ should = 가능성 낮은 가정", "f": "mid" },
+        { "w": "since", "g": "~이니까", "n": "because보다 가벼운 이유", "f": "core" } ],
+      "grammar": "if + 주어 + should + 동사원형 = '만일 ~라면'. 비즈니스 메일의 Should you need anything ~ 이 바로 이 형태예요.",
+      "real": "Should you have any questions, please let me know." },
+    { "en": "\"Depend upon it, my dear, that when there are twenty, I will visit them all.\"",
+      "ko": "\"걱정 마시오, 여보. 스무 명이 되면 내가 전부 방문하리다.\"",
+      "rhythm": "De*pend* up*on*‿it, my *dear*, that when there're *twen*ty, I'll *vis*it‿them *all*.",
+      "words": [ { "w": "Depend upon it", "g": "틀림없어요, 믿어도 돼요", "n": "지금은 You can count on it", "f": "old" } ],
+      "grammar": "when there are twenty — 시간절은 현재형, 주절은 미래(will).",
+      "real": "You can count on it." },
+    { "en": "Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three-and-twenty years had been insufficient to make his wife understand his character.",
+      "ko": "베넷 씨는 영민함, 비꼬는 유머, 과묵함, 변덕이 기묘하게 섞인 사람이라, 23년을 함께 살고도 아내는 그의 성격을 이해하지 못했다.",
+      "rhythm": "Mr. *Ben*net was *so odd*‿a *mix*ture of *quick parts*, sar*cas*tic *hu*mour, re*serve*, and ca*price*, that‿the ex*pe*rience of *three*-and-*twen*ty *years* had‿been insuf*fi*cient to make‿his *wife* under*stand* his *char*acter.",
+      "words": [
+        { "w": "quick parts", "g": "영리함, 재능", "n": "parts = 재능 (고풍)", "f": "old" },
+        { "w": "sarcastic", "g": "비꼬는", "n": "지금도 핵심 단어", "f": "core" },
+        { "w": "caprice", "g": "변덕", "n": "형용사 capricious로 더 자주 써요", "f": "mid" },
+        { "w": "insufficient", "g": "불충분한", "n": "격식. 말로는 not enough", "f": "mid" } ],
+      "grammar": "so + 형용사 + a + 명사 + that ~ — so odd a mixture 어순 주의. 지금은 such an odd mixture that ~ 이 훨씬 흔해요.",
+      "real": "It was such a busy week that I couldn't reply." },
+    { "en": "Her mind was less difficult to develop. She was a woman of mean understanding, little information, and uncertain temper.",
+      "ko": "그녀의 속은 파악하기 훨씬 쉬웠다. 이해력은 얕고, 아는 건 적고, 기분은 종잡을 수 없는 여자였다.",
+      "rhythm": "Her *mind* was *less dif*ficult to de*vel*op. She was‿a *wo*man of *mean* under*stand*ing, *lit*tle infor*ma*tion, and un*cer*tain *tem*per.",
+      "words": [
+        { "w": "develop", "g": "드러내다, 파악하다", "n": "여기선 고풍 뜻 (unfold)", "f": "old" },
+        { "w": "mean", "g": "보잘것없는, 얕은", "n": "지금 mean은 '못된'. 뜻이 바뀐 단어", "f": "old" },
+        { "w": "temper", "g": "기질, 성미", "n": "lose one's temper = 화내다", "f": "core" } ],
+      "grammar": "a woman of + 명사 = '~한 성질의 여자'. a man of few words 와 같은 패턴.",
+      "real": "He's a man of few words." },
+    { "en": "When she was discontented, she fancied herself nervous. The business of her life was to get her daughters married; its solace was visiting and news.",
+      "ko": "불만이 생기면 그녀는 자기 신경이 예민해졌다고 여겼다. 그녀 인생의 일은 딸들을 시집보내는 것이었고, 낙은 방문과 소문이었다.",
+      "rhythm": "When‿she was discon*ten*ted, she *fan*cied her*self ner*vous. The *bus*iness‿of her *life* was to *get*‿her *daugh*ters *mar*ried; its *sol*ace was *vis*iting and *news*.",
+      "words": [
+        { "w": "discontented", "g": "불만스러운", "n": "지금은 unhappy, dissatisfied", "f": "mid" },
+        { "w": "fancied", "g": "~라고 여겼다 (착각)", "n": "영국 구어 fancy = 좋아하다로 지금도 씀", "f": "old" },
+        { "w": "solace", "g": "위안", "n": "find solace in ~ = ~에서 위안을 얻다", "f": "mid" } ],
+      "grammar": "get + 목적어 + 과거분사(married) = '~가 ~되게 하다'. get it done 과 같은 사역 구조예요.",
+      "real": "I need to get this approved by Friday." }
+  ],
+  "pron": [
+    { "w": "sarcastic", "stress": "sar·[cas]·tic", "us": "sɑːrˈkæstɪk", "uk": "sɑːˈkæstɪk", "trap": "강세가 첫 음절이 아니라 '캐'. '사-캐스틱'.", "tip": "æ는 입을 옆으로 크게 벌려요." },
+    { "w": "caprice", "stress": "ca·[price]", "us": "kəˈpriːs", "uk": "kəˈpriːs", "trap": "price(프라이스)처럼 읽지 않아요. '커-프리스', i가 /iː/.", "tip": "프랑스어 유래. 강세는 뒤." },
+    { "w": "insufficient", "stress": "in·suf·[fi]·cient", "us": "ˌɪnsəˈfɪʃənt", "uk": "ˌɪnsəˈfɪʃənt", "trap": "-cient는 /ʃənt/ '션트'. efficient, sufficient와 같은 계열.", "tip": "'피'에 강세, 나머지는 흘려요." },
+    { "w": "solace", "stress": "[sol]·ace", "us": "ˈsɑːləs", "uk": "ˈsɒləs", "trap": "'솔레이스'가 아니라 '살러스'. -ace가 /əs/로 약해져요.", "tip": "palace, necklace의 -ace와 같은 약화." }
+  ],
+  "chunks": [
+    { "c": "Should you ~, ~", "m": "메일 끝맺음의 정석. If you ~의 격식 버전", "formal": "Should you have any questions, please do not hesitate to contact me.", "mid": "If you have any questions, just let me know.", "casual": "Any questions, just shout." },
+    { "c": "You can count on it", "m": "확실히 해주겠다고 약속할 때", "formal": "You have my word.", "mid": "You can count on it.", "casual": "Consider it done." },
+    { "c": "such a ~ that ~", "m": "너무 ~해서 …. so ~ that의 명사 버전", "formal": "It was such a demanding quarter that several deadlines slipped.", "mid": "It was such a busy week that I couldn't reply.", "casual": "Crazy week, couldn't get back to you." }
+  ],
+  "quiz": [
+    { "ko": "궁금한 점 있으시면 언제든 연락 주세요. (격식)", "en": "Should you have any questions, please feel free to contact me.", "hint": "Should you ~" },
+    { "ko": "믿으셔도 돼요. 꼭 할게요.", "en": "You can count on it.", "hint": "count on" },
+    { "ko": "너무 바쁜 주라서 답장을 못 했어요.", "en": "It was such a busy week that I couldn't reply.", "hint": "such a ~ that" },
+    { "ko": "금요일까지 이거 승인받아야 해요.", "en": "I need to get this approved by Friday.", "hint": "get + 목적어 + p.p." },
+    { "ko": "그는 말수가 적은 사람이에요.", "en": "He's a man of few words.", "hint": "a man of ~" }
+  ],
+  "task": { "prompt": "주간 정리. 이번 주에 배운 청크 중 세 개를 골라 이번 주 있었던 일을 30초로 말하세요. such a ~ that ~ 으로 시작해서.", "seed": "It was such a ... week that ...", "examples": "이번 주 업무 · 가족 일정 · 새로 시작한 것" },
+  "roleplay": "금요일 오후, 동료와 한 주를 돌아보는 상황. 상대가 이번 주 어땠는지, 다음 주 계획은 뭔지 묻는다. 이번 주 표현(so ~ that, as soon as, I assure you, put in a good word, at least)을 쓸 기회를 만들어줘.",
+  "tomorrow": "2장 시작. 베넷 씨가 사실은 빙리 씨를 이미 방문했다는 반전이 나와요."
+}

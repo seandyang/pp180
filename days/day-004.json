@@ -1,0 +1,73 @@
+{
+  "day": 4, "total": 180,
+  "work": "Pride and Prejudice", "author": "Jane Austen", "chapter": "Chapter 1",
+  "source_url": "https://www.gutenberg.org/ebooks/1342",
+  "scene_ko": "부인이 감정·논리·경쟁 심리까지 총동원해 남편을 설득하고, 베넷 씨는 끝까지 즐기며 버티는 장면.",
+  "context": "establishment는 결혼으로 얻는 집·수입·지위 전체를 말해요. 딸 한 명이 부자와 결혼하면 나머지 가족의 미래도 안정됐죠. 이웃 루카스 경 부부까지 방문하러 간다는 건, 동네 경쟁이 이미 시작됐다는 뜻이에요.",
+  "audio": { "url": "https://archive.org/download/pride_prejudice_krs_librivox/pride_and_prejudice_01_austen_64kb.mp3", "range": "Chapter 1 · 약 2:05 ~ 2:45", "credit": "LibriVox · Karen Savage 낭독 · 퍼블릭 도메인" },
+  "feedback_webhook": null,
+  "scene": [
+    { "en": "\"My dear, you flatter me. I certainly have had my share of beauty, but I do not pretend to be anything extraordinary now.\"",
+      "ko": "\"여보, 과찬이에요. 나도 한때 미모 좀 있었지만, 지금은 대단하다고 할 처지가 아니죠.\"",
+      "rhythm": "My *dear*, you *flat*ter‿me. I *cer*tainly have‿had my *share*‿of *beau*ty, but‿I do *not* pre*tend* to‿be *an*ything ex*traor*dinary *now*.",
+      "words": [
+        { "w": "flatter", "g": "띄워주다, 아첨하다", "n": "You flatter me = 과찬이세요", "f": "core" },
+        { "w": "my share of", "g": "남만큼은 (겪은/가진)", "n": "I've had my share of problems", "f": "core" },
+        { "w": "pretend", "g": "~라고 자처하다", "n": "여기선 claim의 고풍 뜻. 지금은 '~인 척하다'", "f": "mid" } ],
+      "grammar": "have had — 현재완료로 '지금까지 살면서 겪어봤다'는 경험을 말해요.",
+      "real": "I've had my share of tough clients. — 경험을 겸손하게 말할 때." },
+    { "en": "\"When a woman has five grown-up daughters, she ought to give over thinking of her own beauty.\"",
+      "ko": "\"다 큰 딸이 다섯이면, 여자는 자기 미모 생각은 접어야죠.\"",
+      "rhythm": "When‿a *wo*man has *five grown*-up *daugh*ters, she *ought*‿to give *o*ver *think*ing‿of her *own beau*ty.",
+      "words": [
+        { "w": "ought to", "g": "~해야 한다", "n": "should보다 약간 격식", "f": "mid" },
+        { "w": "give over", "g": "그만두다", "n": "지금은 give up / stop", "f": "old" } ],
+      "grammar": "ought to + 동사원형. 부정은 ought not to.",
+      "real": "We ought to double-check the numbers." },
+    { "en": "\"But, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood.\" \"It is more than I engage for, I assure you.\"",
+      "ko": "\"그래도 여보, 빙리 씨가 동네에 오면 당신이 꼭 가서 만나야 해요.\" \"그건 장담 못 하오, 정말이오.\"",
+      "rhythm": "But, my *dear*, you *must in*deed *go*‿and *see* Mr. *Bing*ley when‿he *comes* into‿the *neigh*bourhood. It's *more* than‿I en*gage* for, I as*sure*‿you.",
+      "words": [
+        { "w": "engage for", "g": "약속하다, 보증하다", "n": "고풍. 지금은 I can't promise that", "f": "old" },
+        { "w": "I assure you", "g": "장담해요, 정말이에요", "n": "격식 있는 확언. 업무 메일 단골", "f": "core" } ],
+      "grammar": "more than I engage for = '내가 약속할 수 있는 것 이상'. 비교급으로 거절을 돌려 말하는 방식이에요.",
+      "real": "I can't promise that, but I'll do my best." },
+    { "en": "\"But consider your daughters. Only think what an establishment it would be for one of them.\"",
+      "ko": "\"딸들을 생각해 봐요. 그중 하나한테 얼마나 대단한 혼처가 될지 생각만 해봐요.\"",
+      "rhythm": "But con*si*der your *daugh*ters. *On*ly *think* what‿an es*tab*lishment‿it would‿be for *one*‿of‿them.",
+      "words": [
+        { "w": "consider", "g": "고려하다, 생각해 보다", "n": "Consider ~ = ~을 생각해 봐요", "f": "core" },
+        { "w": "establishment", "g": "(결혼으로 얻는) 안정된 지위·살림", "n": "이 뜻은 고풍. 지금은 기관·업체", "f": "old" } ],
+      "grammar": "what an + 명사 + 주어 + 동사 — 문장 속에 들어간 감탄문(간접 감탄)이에요.",
+      "real": "Just think what a difference it would make." },
+    { "en": "\"Indeed you must go, for it will be impossible for us to visit him if you do not.\"",
+      "ko": "\"정말 가야 해요. 당신이 안 가면 우리는 그 사람을 찾아갈 수가 없으니까요.\"",
+      "rhythm": "In*deed* you *must go*, for‿it'll‿be im*pos*sible for *us* to *vis*it‿him if‿you *do not*.",
+      "words": [
+        { "w": "for", "g": "왜냐하면 (접속사)", "n": "문어체. 말로는 because", "f": "old" },
+        { "w": "impossible", "g": "불가능한", "n": "It's impossible for A to ~", "f": "core" } ],
+      "grammar": "it will be impossible for us to ~ — 가주어 it + for 의미상 주어 + to 부정사. if 조건절은 현재형.",
+      "real": "It'll be impossible for us to finish on time if we don't get the data." }
+  ],
+  "pron": [
+    { "w": "extraordinary", "stress": "ex·[traor]·di·nar·y", "us": "ɪkˈstrɔːrdəneri", "uk": "ɪkˈstrɔːdnri", "trap": "extra + ordinary로 끊어 '엑스트라오디너리'라고 읽지 않아요. 미국식 '익스트로-디네리', 영국식은 '익스트로드너리'로 더 줄여요.", "tip": "a는 거의 사라지고 '트로'에 힘." },
+    { "w": "assure", "stress": "as·[sure]", "us": "əˈʃʊr", "uk": "əˈʃɔː", "trap": "ss가 /ʃ/예요. '어슈어'. insure, sure와 같은 소리.", "tip": "첫 a는 '어'로 약하게." },
+    { "w": "establishment", "stress": "es·[tab]·lish·ment", "us": "ɪˈstæblɪʃmənt", "uk": "ɪˈstæblɪʃmənt", "trap": "'에스타블리시먼트'로 음절마다 끊지 않아요. '이-스탭-리쉬-먼트', '탭'의 æ는 입을 크게.", "tip": "첫 e는 거의 '이'로 약하게." },
+    { "w": "flatter", "stress": "[flat]·ter", "us": "ˈflætər", "uk": "ˈflætə", "trap": "미국식은 tt가 부드러운 ㄹ 소리(플래러). 영국식은 t를 살려 '플래터'.", "tip": "water, better와 같은 미국식 탄설음." }
+  ],
+  "chunks": [
+    { "c": "You flatter me", "m": "칭찬받았을 때 겸손하게 받아치기", "formal": "That's very kind of you to say.", "mid": "You're too kind. You flatter me.", "casual": "Stop it, you're making me blush." },
+    { "c": "I assure you ~", "m": "상대의 불안을 확실히 덜어줄 때", "formal": "I assure you the issue will be resolved by Friday.", "mid": "Trust me, it'll be fixed by Friday.", "casual": "Don't worry, it'll be fixed." },
+    { "c": "Just think what a ~ it would make", "m": "상상하게 해서 설득하기", "formal": "Consider what an impact this could have on retention.", "mid": "Just think what a difference it would make.", "casual": "Imagine how much easier that'd be." }
+  ],
+  "quiz": [
+    { "ko": "과찬이세요.", "en": "You flatter me. / You're too kind.", "hint": "flatter" },
+    { "ko": "금요일까지 해결된다고 장담드려요.", "en": "I assure you it'll be resolved by Friday.", "hint": "I assure you" },
+    { "ko": "그게 얼마나 큰 차이를 만들지 생각해 보세요.", "en": "Just think what a difference it would make.", "hint": "think what a ~" },
+    { "ko": "까다로운 클라이언트는 저도 겪을 만큼 겪어봤어요.", "en": "I've had my share of difficult clients.", "hint": "my share of" },
+    { "ko": "데이터 없으면 제때 끝내는 건 불가능해요.", "en": "It'll be impossible to finish on time without the data.", "hint": "It's impossible to ~" }
+  ],
+  "task": { "prompt": "동료를 설득해 새 방식을 써보게 하세요. Just think what a difference it would make 와 I assure you 를 넣어서 30초.", "seed": "I know it sounds like a lot, but just think ...", "examples": "새 툴 도입 · 회의 줄이기 · 업무 자동화" },
+  "roleplay": "내가 팀에 새 프로세스를 제안하는 상황. 상대는 '그건 장담 못 하겠는데'라며 망설이고, 나는 이점을 상상하게 하며 설득한다.",
+  "tomorrow": "베넷 씨가 '리지 칭찬은 한마디 넣겠다'며 아내를 더 약 올리는 장면. put in a good word 가 나옵니다."
+}

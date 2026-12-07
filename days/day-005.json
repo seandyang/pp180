@@ -1,0 +1,72 @@
+{
+  "day": 5, "total": 180,
+  "work": "Pride and Prejudice", "author": "Jane Austen", "chapter": "Chapter 1",
+  "source_url": "https://www.gutenberg.org/ebooks/1342",
+  "scene_ko": "베넷 씨가 리지 편애를 숨기지 않고, 부인은 발끈하는 장면. 주인공 엘리자베스(리지)가 처음 언급돼요.",
+  "context": "리지, 즉 엘리자베스가 이 소설의 주인공이에요. 아버지는 대놓고 아끼고 어머니는 그게 못마땅하죠. 딸 다섯 중 누가 누구 편인지, 이 짧은 대화에서 가족 구도가 다 드러납니다.",
+  "audio": { "url": "https://archive.org/download/pride_prejudice_krs_librivox/pride_and_prejudice_01_austen_64kb.mp3", "range": "Chapter 1 · 약 2:45 ~ 3:25", "credit": "LibriVox · Karen Savage 낭독 · 퍼블릭 도메인" },
+  "feedback_webhook": null,
+  "scene": [
+    { "en": "\"You are over-scrupulous, surely. I dare say Mr. Bingley will be very glad to see you; and I will send a few lines by you to assure him of my hearty consent to his marrying whichever he chooses of the girls; though I must throw in a good word for my little Lizzy.\"",
+      "ko": "\"당신 너무 따지는구려. 빙리 씨는 당신을 보면 아주 반가워할 거요. 딸 중 누굴 고르든 결혼을 진심으로 허락한다고 몇 자 적어 당신 편에 보내리다. 다만 우리 리지 칭찬은 한마디 넣어야겠소.\"",
+      "rhythm": "You're *o*ver-*scru*pulous, *sure*ly. I *dare* say Mr. *Bing*ley'll be *ve*ry *glad* to *see*‿you; and‿I'll send‿a *few lines* by‿you to as*sure*‿him of‿my *hear*ty con*sent* to‿his *mar*rying which*ev*er he *choos*es of‿the *girls*; though‿I must *throw*‿in‿a *good word* for‿my *lit*tle *Liz*zy.",
+      "words": [
+        { "w": "over-scrupulous", "g": "지나치게 꼼꼼한·조심스러운", "n": "지금은 You're overthinking it", "f": "old" },
+        { "w": "I dare say", "g": "아마 ~일 거요", "n": "영국식 고풍. 지금은 I'm sure / I bet", "f": "old" },
+        { "w": "throw in a good word for", "g": "~를 좋게 말해주다", "n": "지금은 put in a good word for — 추천할 때 필수", "f": "core" } ],
+      "grammar": "though I must ~ — 문장 끝에 though로 반전을 덧붙여요. whichever he chooses = '그가 고르는 누구든'.",
+      "real": "I'll put in a good word for you with the hiring manager." },
+    { "en": "\"I desire you will do no such thing.\"",
+      "ko": "\"제발 그런 짓은 하지 마세요.\"",
+      "rhythm": "I de*sire* you'll do *no* such *thing*.",
+      "words": [ { "w": "do no such thing", "g": "그런 일은 절대 하지 않다", "n": "지금도 단호한 거절로 써요", "f": "mid" } ],
+      "grammar": "I desire (that) you will ~ — 고풍 명령. 지금은 Please don't. / I'd rather you didn't.",
+      "real": "I'd rather you didn't share it yet." },
+    { "en": "\"Lizzy is not a bit better than the others; and I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia.\"",
+      "ko": "\"리지가 다른 애들보다 나을 게 하나도 없어요. 제인 반만큼도 예쁘지 않고, 리디아 반만큼도 싹싹하지 않다고요.\"",
+      "rhythm": "*Liz*zy's *not*‿a *bit bet*ter than‿the *oth*ers; and‿I'm *sure* she's *not half* so *hand*some as *Jane*, nor *half* so good-*hu*moured as *Lyd*ia.",
+      "words": [
+        { "w": "not a bit", "g": "조금도 ~않다", "n": "not at all의 구어 버전", "f": "core" },
+        { "w": "not half so", "g": "~의 반만큼도 ~않다", "n": "지금은 not half as ~ as", "f": "mid" },
+        { "w": "good-humoured", "g": "성격 좋은, 싹싹한", "n": "미국식 철자 good-humored", "f": "mid" } ],
+      "grammar": "not half so A as B — 비교 대상의 절반에도 못 미친다는 강한 부정.",
+      "real": "This version isn't half as clear as the last one." },
+    { "en": "\"But you are always giving her the preference.\"",
+      "ko": "\"근데 당신은 늘 그 애만 편애하잖아요.\"",
+      "rhythm": "But you're *al*ways *giv*ing‿her the *pref*erence.",
+      "words": [
+        { "w": "always giving", "g": "늘 ~하잖아 (불만)", "n": "be always -ing = 짜증 섞인 반복", "f": "core" },
+        { "w": "preference", "g": "편애, 선호", "n": "지금은 play favorites", "f": "mid" } ],
+      "grammar": "be always + -ing — 진행형에 always를 넣으면 '맨날 그러잖아'라는 불평이 돼요.",
+      "real": "You're always changing the plan at the last minute!" },
+    { "en": "\"They have none of them much to recommend them,\" replied he; \"they are all silly and ignorant like other girls; but Lizzy has something more of quickness than her sisters.\"",
+      "ko": "\"걔들 중 딱히 내세울 만한 애는 없소. 다른 아가씨들처럼 다 철없고 무지하지. 그래도 리지는 자매들보다 눈치가 빠르오.\"",
+      "rhythm": "They have *none*‿of‿them *much* to recom*mend*‿them, re*plied* he; they're *all sil*ly and *ig*norant like *oth*er *girls*; but *Liz*zy has *some*thing *more*‿of *quick*ness than‿her *sis*ters.",
+      "words": [
+        { "w": "recommend", "g": "좋게 보이게 하다", "n": "여기선 '장점이 되다'. a lot to recommend it = 장점이 많다", "f": "mid" },
+        { "w": "quickness", "g": "총명함, 눈치 빠름", "n": "지금은 quick-witted / sharp", "f": "old" } ],
+      "grammar": "none of them = 그들 중 아무도. something more of A than B = B보다 A가 좀 더 있다.",
+      "real": "The new place has a lot to recommend it." }
+  ],
+  "pron": [
+    { "w": "scrupulous", "stress": "[scru]·pu·lous", "us": "ˈskruːpjələs", "uk": "ˈskruːpjʊləs", "trap": "'스크루풀러스'가 아니라 /pjə/ '퓨'가 들어가요. '스크루-퓰-러스'. 강세는 첫 음절.", "tip": "skr 자음 셋 사이에 모음을 넣지 말고 붙여요." },
+    { "w": "consent", "stress": "con·[sent]", "us": "kənˈsent", "uk": "kənˈsent", "trap": "명사도 동사도 강세가 뒤. '컨'은 약하게.", "tip": "content(내용, 앞 강세)와 헷갈리지 않게." },
+    { "w": "ignorant", "stress": "[ig]·no·rant", "us": "ˈɪɡnərənt", "uk": "ˈɪɡnərənt", "trap": "'이그노런트'로 또박또박 읽지 않아요. 가운데 o는 /ə/, '이그너런트'.", "tip": "강세 첫 음절. ignore(뒤 강세)와 달라요." },
+    { "w": "whichever", "stress": "which·[ev]·er", "us": "wɪtʃˈevər", "uk": "wɪtʃˈevə", "trap": "강세가 which가 아니라 ev에 있어요. '위치-에버'.", "tip": "whatever, whoever도 같은 자리." }
+  ],
+  "chunks": [
+    { "c": "put in a good word for ~", "m": "추천·지원해 줄 때. 네트워킹 필수", "formal": "I would be happy to recommend you to the hiring manager.", "mid": "I'll put in a good word for you.", "casual": "I'll vouch for you." },
+    { "c": "I'd rather you didn't ~", "m": "부드럽지만 분명한 거절", "formal": "I would prefer that you not share this yet.", "mid": "I'd rather you didn't share it yet.", "casual": "Please don't share it yet." },
+    { "c": "You're always -ing", "m": "반복되는 불만. 쓸 땐 톤 조심", "formal": "This seems to be a recurring issue.", "mid": "You're always changing the plan last minute.", "casual": "Ugh, you always do this." }
+  ],
+  "quiz": [
+    { "ko": "채용 담당자한테 좋게 말해 둘게요.", "en": "I'll put in a good word for you with the hiring manager.", "hint": "put in a good word" },
+    { "ko": "아직은 공유 안 하셨으면 해요.", "en": "I'd rather you didn't share it yet.", "hint": "I'd rather you didn't" },
+    { "ko": "또 막판에 계획 바꾸시네요!", "en": "You're always changing the plan at the last minute!", "hint": "be always -ing" },
+    { "ko": "이번 버전은 저번 거 반만큼도 명확하지 않아요.", "en": "This version isn't half as clear as the last one.", "hint": "not half as ~ as" },
+    { "ko": "새 사무실은 장점이 많아요.", "en": "The new office has a lot to recommend it.", "hint": "a lot to recommend" }
+  ],
+  "task": { "prompt": "아는 사람을 누군가에게 추천하는 30초. I'll put in a good word for ~ 와 그 사람의 장점 두 가지를 넣어서.", "seed": "I'd be happy to put in a good word for ...", "examples": "예전 동료 · 친구 · 함께 일했던 사람" },
+  "roleplay": "친구가 내가 아는 회사에 지원하려 한다. 친구는 추천을 부탁하고, 나는 해줄 수 있는 것과 아직 말하지 말아야 할 것을 구분해 답한다.",
+  "tomorrow": "부인이 '내 신경 좀 생각해요'라고 하자 베넷 씨가 '당신 신경은 내 오랜 친구'라고 받아치는 장면. get over it 이 나옵니다."
+}
